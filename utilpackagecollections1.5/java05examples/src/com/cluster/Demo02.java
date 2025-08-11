@@ -1,0 +1,27 @@
+package com.cluster;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Demo02 {
+	public static void main(String[] args) {
+		// generics 
+		List<Integer> list = new ArrayList<>();
+
+		// autoboxing
+		list.add(66);
+		list.add(44);
+		list.add(22);
+		list.add(55);
+		list.add(11);
+		
+		// type safety, cannot add String
+		// list.add("cluster");
+
+		// for each loop & auto unboxing
+		for (int x : list) {
+			System.out.println(x);
+		}
+	}
+
+}
